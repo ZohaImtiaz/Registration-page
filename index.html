@@ -1,0 +1,63 @@
+<!-- 
+  Event Registration Form
+  Zoha Imtiaz
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Registration Form</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .error { color: red; font-size: 0.9em; }
+    input.error-border, select.error-border {
+      border: 2px solid red;
+    }
+    #success {
+      color: green;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Event Registration Form</h2>
+
+  <form id="regForm">
+
+    <label>Full Name:</label><br>
+    <input type="text" id="name"><br>
+    <span id="nameError" class="error"></span><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" id="email"><br>
+    <span id="emailError" class="error"></span><br><br>
+
+    <label>Age:</label><br>
+    <input type="number" id="age"><br>
+    <span id="ageError" class="error"></span><br><br>
+
+    <label>Event Type:</label><br>
+    <select id="eventType">
+      <option value="">-- Select Event --</option>
+      <option value="Workshop">Workshop</option>
+      <option value="Seminar">Seminar</option>
+      <option value="Hackathon">Hackathon</option>
+    </select><br><br>
+
+    <label>Session:</label><br>
+    <select id="session">
+      <option value="">-- Select Session --</option>
+    </select><br><br>
+
+    <button type="submit">Register</button>
+
+  </form>
+
+  <p id="success"></p>
+
+  <script src="myscript.js"></script>
+</body>
+</html>
